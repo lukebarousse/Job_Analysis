@@ -30,6 +30,13 @@ Prerequisites: Python installed and environment established with packages from *
 
 1) [Download your appropriate chromedriver](https://chromedriver.chromium.org/downloads) and save it to this repository.
 
+    a) If on mac you may be prompted that chromedrive can't be open.  If so enter this in a terminal at chromdriver location
+
+    ```
+    /usr/local/jobdata/chromedriver 
+    $ xattr -d com.apple.quarantine chromedriver 
+    ```
+
 2) Create a new file called *.env* with your login credentials, also saved to this repository.
 ```
 LINKEDIN_USERNAME=email.address@mail.com

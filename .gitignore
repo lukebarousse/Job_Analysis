@@ -3,3 +3,4 @@ chromedriver
 *.log
 *.csv
 .DS_Store
+fakedata
